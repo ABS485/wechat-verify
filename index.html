@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>设计者电器 - 产品展示</title>
+    <style>
+        * { margin:0; padding:0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f5f5; color: #333; }
+        .container { max-width: 800px; margin:0 auto; padding: 20px; }
+        .header { text-align: center; padding: 40px 20px; background: linear-gradient(135deg, #667eea, #764ba2); color: white; border-radius: 12px; margin-bottom: 30px; }
+        .header h1 { font-size: 2em; margin-bottom: 10px; }
+        .header p { font-size: 1.1em; opacity: 0.9; }
+        .section { background: white; padding: 30px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .section h2 { font-size: 1.5em; margin-bottom: 15px; color: #667eea; }
+        .section p { line-height: 1.8; margin-bottom: 10px; }
+        .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .product { background: #f9f9f9; padding: 20px; border-radius: 8px; text-align: center; }
+        .product h3 { font-size: 1.2em; margin-bottom: 10px; }
+        .product p { font-size: 0.9em; color: #666; }
+        .footer { text-align: center; padding: 20px; color: #999; font-size: 0.9em; }
+        a { color: #667eea; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>设计者电器</h1>
+            <p>专业照明 · 风扇灯 · 小家电</p>
+        </div>
+        <div class="section">
+            <h2>关于我们</h2>
+            <p>设计者电器专注于照明和小家电产品的设计、生产与销售，致力于为消费者提供高品质、高性价比的家居产品。</p>
+            <p>主营：E27螺口风扇灯、太阳能风扇灯、户外折叠风扇等。</p>
+        </div>
+        <div class="section">
+            <h2>产品展示</h2>
+            <div class="products">
+                <div class="product">
+                    <h3>E27螺口风扇灯</h3>
+                    <p>LED灯芯 · 静音大风量 · 卧室餐厅阳台通用</p>
+                </div>
+                <div class="product">
+                    <h3>太阳能风扇灯</h3>
+                    <p>户外露营 · 应急照明 · 可充电</p>
+                </div>
+                <div class="product">
+                    <h3>户外折叠风扇</h3>
+                    <p>便携设计 · 多档调速 · 夏日必备</p>
+                </div>
+            </div>
+        </div>
+        <div class="section">
+            <h2>联系方式</h2>
+            <p>店铺地址：拼多多搜索"设计者电器"</p>
+            <p>商务合作：请联系店铺客服</p>
+        </div>
+        <div class="footer">
+            <p>&copy; 2026 设计者电器 版权所有</p>
+        </div>
+    </div>
+</body>
+</html>
